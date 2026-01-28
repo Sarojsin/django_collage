@@ -15,6 +15,11 @@ def contacts(request):
     }
     return render(request, 'firstapp/contacts.html', context=context)
 
+def about(request):
+    context = {
+        'email': 'about@example.com'
+    }
+    return render(request, 'firstapp/about.html', context=context)
 class StudentViewSet(viewsets.ModelViewSet):
     queryset = Student.objects.all()
     serializer_class = StudentSerializer

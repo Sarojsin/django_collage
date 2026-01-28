@@ -3,6 +3,18 @@
 Contact Page
 {% endblock %}
 {% block content %}
+<style>
+    #contact_nav_div{
+        border: 2px solid black;
+        padding: 10px;
+        margin: 10px;
+    }
+
+</style>
+<div id="contact_nav_div">
 <h1 style="color: red;"> Contact Us </h1>
 <p style="color: brown;"> Email: {{ email }} </p>
+<p style="color: brown;"> Phone: {{ phone }} </p>
+
+</div>
 {% endblock %}
